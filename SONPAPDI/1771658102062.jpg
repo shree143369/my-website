@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Private Gallery</title>
+</head>
+<body style="text-align:center; font-family:Arial; margin-top:100px;">
+
+<script>
+var password = prompt("Enter Password:");
+
+if(password == "777369"){
+document.write("<h1>Welcome</h1>");
+document.write("<img src='photo.jpg' width='400'>");
+}
+else{
+document.write("<h1>Wrong Password</h1>");
+}
+</script>
+
+</body>
+</html>

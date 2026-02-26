@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sonpapdi Login</title>
+  <script>
+    function checkPassword() {
+      var password = document.getElementById("pass").value;
+
+      // Check password
+      if (password === "777369") {
+        // Replace page content instead of navigating (optional)
+        document.body.innerHTML = `
+          <h2>Welcome to Sonpapdi Website</h2>
+          <p>Access Granted! You can now see the homepage content here.</p>
+        `;
+      } else {
+        alert("Wrong Password!");
+      }
+    }
+  </script>
+</head>
+
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+  <h2>Welcome to Sonpapdi Website</h2>
+  <input type="password" id="pass" placeholder="Enter Password">
+  <button onclick="checkPassword()">Login</button>
+</body>
+</html>
